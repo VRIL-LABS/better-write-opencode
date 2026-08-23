@@ -11,7 +11,7 @@ report [#18131](https://github.com/anomalyco/opencode/issues/18131).
 
 ---
 
-<sub>// crafted for the agent community — funding keeps it maintained</sub>
+<sub>// crafted for the agentic AI community — funding keeps it maintained</sub>
 
 [![GitHub Sponsors](assets/donate/github-sponsors.svg)](https://github.com/sponsors/VrilLabs)
 [![Open Collective](assets/donate/open-collective.svg)](https://opencollective.com/vrillabs)
