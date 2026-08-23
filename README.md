@@ -1,5 +1,10 @@
 # better-write-opencode
 
+[![License](https://img.shields.io/github/license/VRIL-LABS/better-write-opencode)](LICENSE)
+[![Stars](https://img.shields.io/github/stars/VRIL-LABS/better-write-opencode?style=social)](https://github.com/VRIL-LABS/better-write-opencode/stargazers)
+[![Issues](https://img.shields.io/github/issues/VRIL-LABS/better-write-opencode)](https://github.com/VRIL-LABS/better-write-opencode/issues)
+[![TypeScript](https://img.shields.io/badge/TypeScript-OpenCode%20Plugin-3178C6?logo=typescript&logoColor=white)](https://github.com/VRIL-LABS/better-write-opencode)
+
 **An [OpenCode](https://github.com/anomalyco/opencode) plugin that keeps `write`
 and `edit` usable with OpenAI-compatible local models, instead of having to turn
 those tools off.**
