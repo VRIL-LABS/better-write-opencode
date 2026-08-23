@@ -1,13 +1,23 @@
 # better-write-opencode
 
-An [OpenCode](https://github.com/anomalyco/opencode) plugin that keeps `write`
+**An [OpenCode](https://github.com/anomalyco/opencode) plugin that keeps `write`
 and `edit` usable with OpenAI-compatible local models, instead of having to turn
-those tools off.
+those tools off.**
 
 Related upstream: issue
 [#29142](https://github.com/anomalyco/opencode/issues/29142), PR
 [#30224](https://github.com/anomalyco/opencode/pull/30224), and the earlier
 report [#18131](https://github.com/anomalyco/opencode/issues/18131).
+
+---
+
+<sub>// crafted for the agent community — funding keeps it maintained</sub>
+
+[![GitHub Sponsors](assets/donate/github-sponsors.svg)](https://github.com/sponsors/VrilLabs)
+[![Open Collective](assets/donate/open-collective.svg)](https://opencollective.com/vrillabs)
+[![Ko-fi](assets/donate/ko-fi.svg)](https://ko-fi.com/vrillabs)
+[![Buy Me a Coffee](assets/donate/buy-me-a-coffee.svg)](https://buymeacoffee.com/vrillabs)
+[![thanks.dev](assets/donate/thanks-dev.svg)](https://thanks.dev/u/gh/vril-labs)
 
 ---
 
